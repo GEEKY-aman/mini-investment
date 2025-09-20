@@ -1,0 +1,10 @@
+{
+  "/auth/signup/page": "app/auth/signup/page.js",
+  "/page": "app/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/logs/page": "app/logs/page.js",
+  "/profile/page": "app/profile/page.js",
+  "/auth/login/page": "app/auth/login/page.js",
+  "/investments/page": "app/investments/page.js",
+  "/products/page": "app/products/page.js"
+}
